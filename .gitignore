@@ -1,0 +1,15 @@
+# Python byte-code
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest cache
+.pytest_cache/
+
+# Local reports
+reports/
+
+# Secrets & Local Configurations
+.env
+*.local
+config.json
